@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>3 Brothers Espresso — The Glass Box Project</title>
+  <meta name="description" content="A worker-owned cooperative bridging high-tech roasting precision and the manual craft of specialty coffee. Technical precision. Financial transparency. Radical sustainability." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Blueprint grid overlay (decorative) -->
+  <div class="blueprint-grid" aria-hidden="true"></div>
+  <div class="grain" aria-hidden="true"></div>
+
+  <!-- Top status bar -- mimics a sensor readout -->
+  <header class="status-bar" role="banner">
+    <div class="status-bar__inner">
+      <div class="status-bar__cluster">
+        <span class="status-dot" aria-hidden="true"></span>
+        <span class="status-bar__label">ROASTER_01</span>
+        <span class="status-bar__value">ONLINE</span>
+      </div>
+      <div class="status-bar__cluster status-bar__cluster--center">
+        <span class="status-bar__label">BATCH</span>
+        <span class="status-bar__value" id="batch-id">— — — —</span>
+      </div>
+      <div class="status-bar__cluster">
+        <span class="status-bar__label">UTC</span>
+        <span class="status-bar__value" id="clock">00:00:00</span>
+      </div>
+    </div>
+  </header>
+
+  <!-- Primary nav -->
+  <nav class="nav" aria-label="Primary">
+    <a class="nav__brand" href="#top">
+      <span class="nav__logo" aria-hidden="true">
+        <img src="assets/logo.png" alt="" />
+      </span>
+      <span class="nav__wordmark">
+        <span class="nav__wordmark-line">3 BROTHERS</span>
+        <span class="nav__wordmark-sub">ESPRESSO ROASTING CO.</span>
+      </span>
+    </a>
+    <ul class="nav__links">
+      <li><a href="#pillars">// PILLARS</a></li>
+      <li><a href="#glass-box">// GLASS_BOX</a></li>
+      <li><a href="#process">// PROCESS</a></li>
+      <li><a href="#coop">// CO-OP</a></li>
+      <li><a href="#contact">// CONTACT</a></li>
+    </ul>
+  </nav>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero__crosshair hero__crosshair--tl" aria-hidden="true"></div>
+      <div class="hero__crosshair hero__crosshair--tr" aria-hidden="true"></div>
+      <div class="hero__crosshair hero__crosshair--bl" aria-hidden="true"></div>
+      <div class="hero__crosshair hero__crosshair--br" aria-hidden="true"></div>
+
+      <div class="hero__meta">
+        <span class="tag tag--cyan">DOC_REV 1.0</span>
+        <span class="tag">EST. 2026</span>
+        <span class="tag">DURANGO, CO</span>
+      </div>
+
+      <h1 class="hero__headline">
+        <span class="hero__line">Specialty coffee,</span>
+        <span class="hero__line hero__line--accent">measured.</span>
+      </h1>
+
+      <p class="hero__lede">
+        A worker-owned cooperative bridging high-tech roasting precision and the manual craft
+        of specialty coffee. We replace guesswork with sensors, opacity with ledgers, and
+        marketing with data.
+      </p>
+
+      <div class="hero__readouts">
+        <div class="readout">
+          <span class="readout__label">EXTRACTION_YIELD</span>
+          <span class="readout__value"><span data-counter="21" data-suffix="%">0%</span></span>
+          <span class="readout__delta">±0.3</span>
+        </div>
+        <div class="readout">
+          <span class="readout__label">SOURCE_ALTITUDE</span>
+          <span class="readout__value"><span data-counter="1800" data-suffix=" MASL">0 MASL</span></span>
+          <span class="readout__delta">VERIFIED</span>
+        </div>
+        <div class="readout">
+          <span class="readout__label">FARMER_SHARE</span>
+          <span class="readout__value"><span data-counter="38" data-suffix="%">0%</span></span>
+          <span class="readout__delta">OF_RETAIL</span>
+        </div>
+        <div class="readout">
+          <span class="readout__label">CARBON_OFFSET</span>
+          <span class="readout__value"><span data-counter="100" data-suffix="%">0%</span></span>
+          <span class="readout__delta">SCOPE_1+2</span>
+        </div>
+      </div>
+
+      <div class="hero__actions">
+        <a href="#glass-box" class="btn btn--primary">Open the Glass Box <span aria-hidden="true">→</span></a>
+        <a href="#process" class="btn btn--ghost">Read the Spec Sheet</a>
+      </div>
+    </section>
+
+    <!-- PILLARS -->
+    <section id="pillars" class="pillars section">
+      <div class="section__head">
+        <span class="section__index">§ 01</span>
+        <h2 class="section__title">The Three Pillars</h2>
+        <p class="section__sub">Every decision — sourcing, hiring, pricing — is filtered through these.</p>
+      </div>
+
+      <div class="pillar-grid">
+        <article class="pillar">
+          <div class="pillar__num">01</div>
+          <h3 class="pillar__title">Technical Precision</h3>
+          <p class="pillar__body">
+            We treat roasting as a technical system. Real-time bean-probe and exhaust
+            sensors log every batch. Profiles are repeatable to within tenths of a degree.
+          </p>
+          <ul class="pillar__specs">
+            <li><span>BEAN_PROBE</span><span>±0.1°C</span></li>
+            <li><span>SAMPLES/SEC</span><span>4 Hz</span></li>
+            <li><span>BATCH_LOG</span><span>RETAINED</span></li>
+          </ul>
+        </article>
+
+        <article class="pillar pillar--featured">
+          <div class="pillar__num">02</div>
+          <h3 class="pillar__title">Financial Transparency</h3>
+          <p class="pillar__body">
+            The Glass Box. We publish the full economic journey of every coffee — from
+            farmgate price to our internal margin. An informed customer is a partner.
+          </p>
+          <ul class="pillar__specs">
+            <li><span>FARMGATE_$</span><span>PUBLISHED</span></li>
+            <li><span>MARGIN</span><span>DISCLOSED</span></li>
+            <li><span>AUDIT</span><span>ANNUAL</span></li>
+          </ul>
+        </article>
+
+        <article class="pillar">
+          <div class="pillar__num">03</div>
+          <h3 class="pillar__title">Radical Sustainability</h3>
+          <p class="pillar__body">
+            Regenerative agriculture, high-efficiency roasting, plastic-free distribution.
+            The environment is a stakeholder in our cooperative, not an externality.
+          </p>
+          <ul class="pillar__specs">
+            <li><span>PACKAGING</span><span>HOME_COMPOST</span></li>
+            <li><span>ROASTER_kWh</span><span>-32% YoY</span></li>
+            <li><span>TRANSIT</span><span>CO₂_OFFSET</span></li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- GLASS BOX DASHBOARD -->
+    <section id="glass-box" class="glass-box section">
+      <div class="section__head">
+        <span class="section__index">§ 02</span>
+        <h2 class="section__title">The Glass Box</h2>
+        <p class="section__sub">
+          Pick a coffee. See exactly where every dollar went.
+          No marketing. No abstractions. The ledger is open.
+        </p>
+      </div>
+
+      <!-- Coffee selector -->
+      <div class="coffee-selector" role="tablist" aria-label="Select a coffee origin">
+        <button class="coffee-tab is-active" role="tab" aria-selected="true" data-coffee="finca-luna">
+          <span class="coffee-tab__id">LOT_2026-A</span>
+          <span class="coffee-tab__name">Finca Luna</span>
+          <span class="coffee-tab__origin">Huila, Colombia</span>
+        </button>
+        <button class="coffee-tab" role="tab" aria-selected="false" data-coffee="kibirizi">
+          <span class="coffee-tab__id">LOT_2026-B</span>
+          <span class="coffee-tab__name">Kibirizi Station</span>
+          <span class="coffee-tab__origin">Kayanza, Burundi</span>
+        </button>
+        <button class="coffee-tab" role="tab" aria-selected="false" data-coffee="el-tigre">
+          <span class="coffee-tab__id">LOT_2026-C</span>
+          <span class="coffee-tab__name">El Tigre</span>
+          <span class="coffee-tab__origin">Chiapas, Mexico</span>
+        </button>
+      </div>
+
+      <!-- Dashboard -->
+      <div class="dashboard">
+        <!-- Farm card -->
+        <div class="panel panel--farm">
+          <div class="panel__head">
+            <span class="panel__label">FARM_DATA</span>
+            <span class="panel__id" data-field="lot_id">LOT_2026-A</span>
+          </div>
+          <h3 class="panel__title" data-field="farm_name">Finca Luna</h3>
+          <dl class="farm-data">
+            <div><dt>PRODUCER</dt><dd data-field="producer">María & José Restrepo</dd></div>
+            <div><dt>REGION</dt><dd data-field="region">Huila, Colombia</dd></div>
+            <div><dt>ALTITUDE</dt><dd data-field="altitude">1,820 MASL</dd></div>
+            <div><dt>VARIETAL</dt><dd data-field="varietal">Caturra · Pink Bourbon</dd></div>
+            <div><dt>PROCESS</dt><dd data-field="process">Washed · 36 hr ferment</dd></div>
+            <div><dt>HARVEST</dt><dd data-field="harvest">Oct 2025</dd></div>
+            <div><dt>CERT.</dt><dd data-field="cert">Regenerative · Organic</dd></div>
+            <div><dt>CUPPING</dt><dd data-field="cupping">87.5</dd></div>
+          </dl>
+          <div class="farm-data__notes" data-field="notes">
+            "Generational family farm. Shaded under native guamo trees. 100% of premium
+            paid above C-market reinvested into wet-mill upgrades."
+          </div>
+        </div>
+
+        <!-- Price waterfall -->
+        <div class="panel panel--waterfall">
+          <div class="panel__head">
+            <span class="panel__label">PRICE_WATERFALL</span>
+            <span class="panel__id">PER 12oz / 340g BAG</span>
+          </div>
+          <div class="waterfall" id="waterfall" aria-label="Price breakdown chart"></div>
+          <div class="waterfall__legend">
+            <div><span class="legend-swatch" style="--c: var(--cyan)"></span>Farmgate</div>
+            <div><span class="legend-swatch" style="--c: var(--cyan-dim)"></span>Logistics</div>
+            <div><span class="legend-swatch" style="--c: var(--sienna)"></span>Roast & Pkg</div>
+            <div><span class="legend-swatch" style="--c: var(--sienna-dim)"></span>Co-op Margin</div>
+            <div><span class="legend-swatch" style="--c: var(--bone)"></span>Retail</div>
+          </div>
+        </div>
+
+        <!-- Roast profile chart -->
+        <div class="panel panel--profile">
+          <div class="panel__head">
+            <span class="panel__label">ROAST_PROFILE</span>
+            <span class="panel__id" data-field="roast_id">PROF_LUNA-MED</span>
+          </div>
+          <div class="roast-chart-wrap">
+            <svg class="roast-chart" id="roast-chart" viewBox="0 0 600 300" preserveAspectRatio="none" aria-label="Roast temperature curve over time">
+              <!-- grid drawn dynamically -->
+            </svg>
+            <div class="roast-chart__y-label">TEMP °C</div>
+            <div class="roast-chart__x-label">TIME (mm:ss)</div>
+          </div>
+          <div class="roast-events">
+            <div class="roast-event">
+              <span class="roast-event__t">02:30</span>
+              <span class="roast-event__label">CHARGE</span>
+            </div>
+            <div class="roast-event">
+              <span class="roast-event__t">06:42</span>
+              <span class="roast-event__label">YELLOW</span>
+            </div>
+            <div class="roast-event">
+              <span class="roast-event__t">09:18</span>
+              <span class="roast-event__label">FIRST_CRACK</span>
+            </div>
+            <div class="roast-event">
+              <span class="roast-event__t">11:54</span>
+              <span class="roast-event__label">DROP</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tasting / cup notes -->
+        <div class="panel panel--tasting">
+          <div class="panel__head">
+            <span class="panel__label">CUP_PROFILE</span>
+            <span class="panel__id">SCAA_METHOD</span>
+          </div>
+          <ul class="tasting" data-field="tasting">
+            <li><span>BODY</span><div class="tasting__bar"><i style="--v: 70%"></i></div><span class="tasting__num">7.0</span></li>
+            <li><span>ACIDITY</span><div class="tasting__bar"><i style="--v: 85%"></i></div><span class="tasting__num">8.5</span></li>
+            <li><span>SWEETNESS</span><div class="tasting__bar"><i style="--v: 88%"></i></div><span class="tasting__num">8.8</span></li>
+            <li><span>BALANCE</span><div class="tasting__bar"><i style="--v: 82%"></i></div><span class="tasting__num">8.2</span></li>
+            <li><span>CLEAN_CUP</span><div class="tasting__bar"><i style="--v: 90%"></i></div><span class="tasting__num">9.0</span></li>
+          </ul>
+          <div class="tasting__notes">
+            <span class="tasting__notes-label">FLAVOR_NOTES</span>
+            <p data-field="flavor">red currant, white peach, brown sugar, jasmine finish</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROCESS / SPEC SHEET -->
+    <section id="process" class="process section">
+      <div class="section__head">
+        <span class="section__index">§ 03</span>
+        <h2 class="section__title">The Spec Sheet</h2>
+        <p class="section__sub">From green bean to cup — every step instrumented, every step documented.</p>
+      </div>
+      <ol class="process-list">
+        <li class="process-step">
+          <div class="process-step__num">001</div>
+          <div class="process-step__body">
+            <h3>Source</h3>
+            <p>Direct relationships with smallholder cooperatives. Minimum 2× C-market price floor; premiums published per lot.</p>
+          </div>
+          <div class="process-step__metric"><span>FARMGATE_$</span><strong>PUBLISHED</strong></div>
+        </li>
+        <li class="process-step">
+          <div class="process-step__num">002</div>
+          <div class="process-step__body">
+            <h3>Receive & Cup</h3>
+            <p>Every arrival lot is moisture-tested, density-graded, and triangle-cupped against last harvest.</p>
+          </div>
+          <div class="process-step__metric"><span>QC_SAMPLE</span><strong>3× / LOT</strong></div>
+        </li>
+        <li class="process-step">
+          <div class="process-step__num">003</div>
+          <div class="process-step__body">
+            <h3>Profile Development</h3>
+            <p>Initial profile derived from prior data + bean density model. Iterated across 4–6 calibration roasts.</p>
+          </div>
+          <div class="process-step__metric"><span>ITERATIONS</span><strong>4–6</strong></div>
+        </li>
+        <li class="process-step">
+          <div class="process-step__num">004</div>
+          <div class="process-step__body">
+            <h3>Production Roast</h3>
+            <p>Drum roaster instrumented with bean-probe, exhaust, and airflow sensors. Profile deviation ≤ 2°C tolerance.</p>
+          </div>
+          <div class="process-step__metric"><span>TOLERANCE</span><strong>≤ 2°C</strong></div>
+        </li>
+        <li class="process-step">
+          <div class="process-step__num">005</div>
+          <div class="process-step__body">
+            <h3>Pack & Ship</h3>
+            <p>Home-compostable bags. Carbon-neutral ground shipping. Batch ID printed; profile available via QR.</p>
+          </div>
+          <div class="process-step__metric"><span>PACKAGING</span><strong>HOME_COMPOST</strong></div>
+        </li>
+      </ol>
+    </section>
+
+    <!-- CO-OP -->
+    <section id="coop" class="coop section">
+      <div class="section__head">
+        <span class="section__index">§ 04</span>
+        <h2 class="section__title">Worker-Owned</h2>
+        <p class="section__sub">Three founders. One vote each. No outside investors.</p>
+      </div>
+      <div class="coop__grid">
+        <div class="coop__card">
+          <div class="coop__card-id">MEMBER_001</div>
+          <div class="coop__card-role">CO-FOUNDER · GREEN BUYER</div>
+          <p>Sources every lot. Travels two harvests a year. The reason farmgate prices are never abstract.</p>
+        </div>
+        <div class="coop__card">
+          <div class="coop__card-id">MEMBER_002</div>
+          <div class="coop__card-role">CO-FOUNDER · HEAD ROASTER</div>
+          <p>Owns the profile library. Wrote the data-logging stack. Insists 4 Hz sampling is the bare minimum.</p>
+        </div>
+        <div class="coop__card">
+          <div class="coop__card-id">MEMBER_003</div>
+          <div class="coop__card-role">CO-FOUNDER · OPERATIONS</div>
+          <p>Maintains the Glass Box ledger. Reconciles every invoice. Believes a P&L is a public document.</p>
+        </div>
+      </div>
+      <div class="coop__charter">
+        <span class="coop__charter-label">CHARTER · ART. III</span>
+        <p>
+          "No member-owner shall earn more than three times the lowest-paid member.
+          All profit above operating reserve is distributed by patronage. The books are open
+          to any customer who asks."
+        </p>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="contact section">
+      <div class="section__head">
+        <span class="section__index">§ 05</span>
+        <h2 class="section__title">Open Channel</h2>
+        <p class="section__sub">Wholesale inquiries, cooperative questions, or just a roast nerd hello.</p>
+      </div>
+      <div class="contact__grid">
+        <div class="contact__card">
+          <span class="contact__label">EMAIL</span>
+          <a href="mailto:hello@3brothersespresso.coop" class="contact__value">hello@3brothersespresso.coop</a>
+        </div>
+        <div class="contact__card">
+          <span class="contact__label">ROASTERY</span>
+          <span class="contact__value">000 Camino del Rio<br/>Durango, CO 81301</span>
+        </div>
+        <div class="contact__card">
+          <span class="contact__label">HOURS</span>
+          <span class="contact__value">Tue–Sat · 07:00–14:00<br/>Cuppings every Friday at 10:00</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer__row">
+      <span class="footer__brand">3 BROTHERS ESPRESSO ROASTING CO.</span>
+      <span class="footer__meta">DOC_REV 1.0 · COMPILED 2026</span>
+      <span class="footer__meta">© 2026 · WORKER-OWNED COOPERATIVE</span>
+    </div>
+    <div class="footer__disclaimer">
+      This site is a portfolio / concept project. 3 Brothers Espresso is not a real company.
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
